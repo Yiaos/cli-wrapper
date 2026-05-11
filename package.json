@@ -1,0 +1,17 @@
+{
+  "name": "cli-wrapper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP wrapper for CLI tools with Claude/OpenAI API compatibility",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "fastify": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
